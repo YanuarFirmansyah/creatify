@@ -7,6 +7,7 @@ import Footer from "./components/Footer";
 import LoadingSpinner from "./components/LoadingSpinner";
 import { Outlet } from "react-router-dom";
 import ScrollToTop from "./router/ScrollToTop";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
      const { loading } = useAuth();
@@ -33,6 +34,7 @@ function App() {
 
                {/* Footer */}
                <Footer />
+               <SpeedInsights />
           </div>
      );
 }
